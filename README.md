@@ -8,6 +8,8 @@ I lead distributed customer support teams (10–20 agents, **96%+ team QA scores
 - Deep experience in **Intercom** (workflows, routing, Fin AI, API), **QA auditing**, **DSAT root-cause analysis**, and **WFM operations**
 - Fluent in **English** & native **Arabic** · Based in the Philippines
 
+> Tools below are built using **AI-assisted development** — I own problem scoping, workflow design, testing, QA, and rollout.
+
 ---
 
 ## Featured Support Tools
@@ -27,7 +29,7 @@ Most of my production tools run internally and remain in private repositories to
 
 - **Support Platforms & AI:** Intercom (Workflows, Routing, Fin AI, API), Zendesk, Playvox, AI Agent Troubleshooting
 - **Support Operations:** QA Auditing, DSAT Root-Cause Scrubbing, Workforce Management (WFM), Escalation & Bug Triage, SOP & KB Documentation
-- **Automation & Tooling:** Chrome Extensions (MV3), Google Apps Script, JavaScript, Python (FastAPI), React, SQLite, Workflow Automation
+- **Automation & Tooling:** AI-Assisted Tool Building (Python/FastAPI, React, SQLite, Google Apps Script, Chrome MV3), Workflow Automation, Intercom API
 
 ---
 
