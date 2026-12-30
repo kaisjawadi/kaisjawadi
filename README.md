@@ -1,33 +1,35 @@
 # Kais Jawadi
 
-**Customer Support Team Lead | Support Operations, QA & AI Workflows**
+**Customer Support Team Lead | Support & CX Operations**
 
-I lead distributed customer support teams (10–20 agents, **96%+ team QA scores**) and build practical internal tools that remove friction for everyone from frontline agents to operations management.
+**[kaisjawadi.com](https://kaisjawadi.com)** · [LinkedIn](https://linkedin.com/in/kaisjawadi)
+
+I lead a remote customer support team (10 agents, 20 at peak, **96%+ team QA scores**). When the same problem keeps coming back, I find out why and fix the cause. Sometimes that means coaching or a better process, and sometimes it means building the tool myself.
 
 - 6+ years in remote customer & technical support (2.5 years as a Team Lead)
-- Deep experience in **Intercom** (workflows, routing, Fin AI, API), **QA auditing**, **DSAT root-cause analysis**, and **WFM operations**
+- Deep experience in **Intercom** (workflows, routing, API), **QA auditing**, **DSAT root-cause analysis**, and **WFM operations**
 - Fluent in **English** & native **Arabic** · Based in the Philippines
 
-> Tools below are built using **AI-assisted development** — I own problem scoping, workflow design, testing, QA, and rollout.
+> I built the tools below on my own, using **AI-assisted development**. I handled the problem scoping, design, testing and rollout.
 
 ---
 
 ## Featured Support Tools
 
-Most of my production tools run internally and remain in private repositories to protect company and customer data. A sanitized showcase of **Quality Pulse** is available publicly below.
+Most of these run internally, so their repositories are private to protect company and customer data. **Quality Pulse** has a public copy you can read and install.
 
 | Project | Visibility | What It Does | Stack | Impact |
 | :--- | :--- | :--- | :--- | :--- |
-| **[Quality Pulse](https://github.com/kaisjawadi/quality-pulse-intercom)** | Public showcase | On-device Chrome MV3 extension for Intercom highlighting PII, health keywords, custom terms, internal link leaks, and duplicate open tickets | Chrome MV3 · JavaScript | Adopted across most agents; **43% fewer** compliance-related QA deductions |
-| **QA Analyzer** | Private | Transforms Playvox QA CSV exports into KPIs, mistake breakdowns, evaluator calibration deltas, rubric hygiene diagnostics, Weekly/Monthly decks, and an interactive QA Copilot | FastAPI · React · SQLite | Saves **~1 hr/week** (weekly) & **~3 hrs/month** (monthly) on reporting |
-| **Workforce Management (WFM)** | Private | Unified portal replacing fragmented Sheets/Forms for live breaks, capacity bands, leave approvals, holiday-pay calculations, and roster updates (DST-safe) | Google Apps Script · JavaScript | One-click leave approvals auto-updating balances & schedules; automated test suite |
-| **DSAT Audit Pipeline** | Private | Daily pipeline pulling 1–3 star Intercom conversations (read-only API/exports), redacting JSON, and auditing human-agent turns against a versioned 14-criterion rubric | Python · Intercom API · AI Agents | Replaces **3+ hrs/week** of manual DSAT scrubbing per team lead |
+| **[Quality Pulse](https://github.com/kaisjawadi/quality-pulse-intercom)** | Public copy | Chrome extension that marks personal and health details in customer messages, internal links in agent messages, and custom words in either. It also points out a customer's other open tickets. Everything runs in the browser | Chrome MV3 · JavaScript | Used by most agents; **43% fewer** QA points lost to compliance mistakes |
+| **DSAT Audit** | Private | Reads the 1 to 3 star chats every day, removes personal details, and has an AI auditor check each one against 14 criteria with quotes as evidence. Team leads can disagree with a verdict, and I use that to improve the rubric | Python · Intercom API · Claude | Replaces **3+ hrs/week** of manual review per team lead |
+| **QA Analyzer** | Private | Turns Playvox QA exports into points lost, repeat mistakes, evaluator calibration, coaching goals, a weekly update and a monthly PowerPoint. Agents get their own view, and a copilot answers questions about the data | FastAPI · React · SQLite | Saves **~1 hr/week** and **~3 hrs/month** on reporting |
+| **My Space** | Private | One place for agents to book breaks within per-channel limits, see who is on break now, and request leave. Approvers get coverage warnings, and an approval updates the balance and the schedule | Google Apps Script · JavaScript | Replaced separate Sheets and Forms |
 
 ---
 
 ## Stack & Focus Areas
 
-- **Support Platforms & AI:** Intercom (Workflows, Routing, Fin AI, API), Zendesk, Playvox, AI Agent Troubleshooting
+- **Support Platforms:** Intercom (Workflows, Routing, API), Zendesk, Playvox
 - **Support Operations:** QA Auditing, DSAT Root-Cause Scrubbing, Workforce Management (WFM), Escalation & Bug Triage, SOP & KB Documentation
 - **Automation & Tooling:** AI-Assisted Tool Building (Python/FastAPI, React, SQLite, Google Apps Script, Chrome MV3), Workflow Automation, Intercom API
 
@@ -35,4 +37,5 @@ Most of my production tools run internally and remain in private repositories to
 
 ## Connect
 
+- **Website:** [kaisjawadi.com](https://kaisjawadi.com)
 - **LinkedIn:** [linkedin.com/in/kaisjawadi](https://linkedin.com/in/kaisjawadi)
