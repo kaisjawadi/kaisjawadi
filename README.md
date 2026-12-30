@@ -4,7 +4,7 @@
 
 **[kaisjawadi.com](https://kaisjawadi.com)** · [LinkedIn](https://linkedin.com/in/kaisjawadi)
 
-I lead a remote customer support team (10 agents, 20 at peak, **96%+ team QA scores**). When the same problem keeps coming back, I find out why and fix the cause. Sometimes that means coaching or a better process, and sometimes it means building the tool myself.
+I lead a remote customer support team (13 agents, 20 at peak, **96%+ team QA scores**). When the same problem keeps coming back, I find out why and fix the cause. Sometimes that means coaching or a better process, and sometimes it means building the tool myself.
 
 - 6+ years in remote customer & technical support (2.5 years as a Team Lead)
 - Deep experience in **Intercom** (workflows, routing, API), **QA auditing**, **DSAT root-cause analysis**, and **WFM operations**
